@@ -1,0 +1,11 @@
+# Wiki Home Page: Andrew Wood ID: 22027769
+## BSC (Hons) Computing 
+I have enjoyed computing since I was young and I have come onto the course to learn new things and widen my knowledge
+## CO452 Lesson: Fri 9:00 Andrew
+## Course Work Assessment Part A
+1. [App01: LabClass]()   
+2. [App02: Ticket Machine]()   
+3. [App03: Student Grades]()   
+4. [App04: Stock Management]()
+## Course Work Assessment Part B
+[Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
