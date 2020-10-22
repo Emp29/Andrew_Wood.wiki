@@ -4,7 +4,7 @@ I have enjoyed computing since I was young and I have come onto the course to le
 ## CO452 Lesson: Fri 9:00 Andrew
 ## Course Work Assessment Part A
 1. [App01: LabClass](https://github.com/Emp29/Andrew_Wood/wiki/App01:-LabClass)   
-2. [App02: Ticket Machine]()   
+2. [App02: Ticket Machine](https://github.com/Emp29/Andrew_Wood/wiki/App02:-TicketMachine)   
 3. [App03: Student Grades]()   
 4. [App04: Stock Management]()
 ## Course Work Assessment Part B
