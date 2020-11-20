@@ -18,7 +18,7 @@ The LabClass class represents an enrolment list for one lab class. It stores the
 *To be completed by the student*   
 
 [Testing LabClass ](https://github.com/Emp29/Andrew_Wood/blob/master/lab-classes/lab-classes%201.txt)   
-[Requirements Testing Part 2](https://github.com/Emp29/Andrew_Wood/blob/master/images/bluejay%20labclass.PNG)   
+[Requirements Testing Part 2](https://github.com/Emp29/Andrew_Wood/blob/master/lab-classes/lab-classes%202.txt)   
 
 *These links should go the the testing files in the repository code*
 ## Evaluation
