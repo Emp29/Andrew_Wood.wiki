@@ -68,5 +68,6 @@ This concept is introduced in Chapter 6 of BlueJ
 
 ## Testing
 ![App02 Class Diagram](https://github.com/Emp29/Andrew_Wood/blob/master/Ticket%20Machine/2020-10-23%20(13).png)
+![App02 Testing]https://github.com/Emp29/Andrew_Wood/blob/master/Ticket%20Machine.txt
 ## Evaluation
 *To be completed by the student*
