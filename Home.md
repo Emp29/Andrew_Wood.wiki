@@ -5,7 +5,7 @@ I have enjoyed computing since I was young and I have come onto the course to le
 ## Course Work Assessment Part A
 1. [App01: LabClass](https://github.com/Emp29/Andrew_Wood/wiki/App01:-LabClass)   
 2. [App02: Ticket Machine](https://github.com/Emp29/Andrew_Wood/wiki/App02:-TicketMachine)   
-3. [App03: Student Grades]()   
+3. [App03: Student Grades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App04:-Products)   
 4. [App04: Stock Management]()
 ## Course Work Assessment Part B
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
